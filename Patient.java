@@ -33,5 +33,11 @@ class Patient {
     public String toString() {
         return "Patient{name='" + name + "', age=" + age + ", disease='" + disease + "'}";
     }
+    public void getPatientInfo(){
+      System.out.println(name);
+      System.out.println(age);
+      System.out.println(bloodGroup);
+      System.out.println(disease);
+  }
 }
 
